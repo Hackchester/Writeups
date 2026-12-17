@@ -1,6 +1,11 @@
 {
-  "generated": "2026-11-01T17:48:52Z",
+  "generated": "2026-12-17T15:13:38Z",
   "ctfs": [
+    {
+      "slug": "TUCTF 2026",
+      "name": "TUCTF 2026",
+      "year": "2026"
+    },
     {
       "slug": "SunshineCTF 2026",
       "name": "SunshineCTF 2026",
@@ -23,6 +28,28 @@
     }
   ],
   "writeups": [
+    {
+      "id": "2026/TUCTF 2026/PrintBait",
+      "path": "writeups/2026/TUCTF 2026/PrintBait.md",
+      "title": "Print Bait Ooh Ha Ha!",
+      "authors": [
+        "Brightshades"
+      ],
+      "date": "2026-12-05",
+      "year": "2026",
+      "ctf": "TUCTF 2026",
+      "category": "Misc",
+      "categories": [
+        "Misc",
+        "TUCTF 2026"
+      ],
+      "tags": [
+        "3d printing"
+      ],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "I do enjoy Misc challenges, and this is one of only two misc challenges for this CTF the other being a game where you can deplete your time to give it to your teammates, or just se…"
+    },
     {
       "id": "2026/Hack-O-Lantern/Wait_for_it",
       "path": "writeups/2026/Hack-O-Lantern/Wait_for_it.md",
