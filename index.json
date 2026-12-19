@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T02:32:45Z",
+  "generated": "2026-12-19T02:44:18Z",
   "ctfs": [
     {
       "slug": "TUCTF 2026",
@@ -49,7 +49,7 @@
       ],
       "partial_solve": false,
       "used_ai": false,
-      "excerpt": "We are provided the binary for this challenge, also contained here as salt_shed."
+      "excerpt": "We are provided the binary for this challenge, salt_shed."
     },
     {
       "id": "2026/TUCTF 2026/PrintBait",
