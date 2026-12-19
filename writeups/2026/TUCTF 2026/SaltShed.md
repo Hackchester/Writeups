@@ -10,7 +10,7 @@ used_ai: false
 
 # Salt Shed
 ## Manual Inspection
-We are provided the binary for this challenge, also contained here as salt_shed.  
+We are provided the binary for this challenge, salt_shed.  
 Taking a look, I'm able to add orders for salt , providing the truck's name, and I am able to add notes to the orders, specifying their length. After doing so, I'm also able to view the existing orders' truck names and notes:
 
 ![Demonstration of the described functionality](../../assets/2026/SaltShed/SaltShedTest.png)
@@ -20,7 +20,7 @@ Since the user inputs (the truck name and the note) are printed out again, I che
 ![There is a format string vulnerability for the truck name](../../assets/2026/SaltShed/SaltShedFormat.png)
 
 From these results, it's clear that there is a format string vulnerability for the truck name, but not the note that we can attach to it.  
-Knowing this, I created a python script to leak the first 50 stack addresses, included here as leakstack.py. This is what it outputs:
+Knowing this, I created a python script to leak the first 50 stack addresses, leakstack.py. This is what it outputs:
 
 ![](../../assets/2026/SaltShed/SaltShedStack.png)
 
@@ -49,13 +49,13 @@ The most interesting thing here is finding our target function, open_gate:
 ![](../../assets/2026/SaltShed/SaltShedOpenGate.png)
 
 This reads the flag from an environment variable and prints it out, or, if the environment variable is not set, it prints (ask an admin).  
-There was nothing of note here that I hadn't already discovered.
+There was nothing else of note here that I hadn't already discovered.
 
 ## Exploitation
 
 Using leakstack.py, and checking what works and what doesn't, I found that stack index 31 contains the canary, and stack index 13 contains the address of main.  
 Using these, I can exploit the buffer overflow to overwrite the return address with the address of open_gate.  
-The full script is below, and also included here as exploit.py:  
+The full script is below:  
 ```
 from pwn import *
 
