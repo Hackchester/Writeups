@@ -1,3 +1,13 @@
+---
+title: "Salt Shed"
+author: "Calvin Hall"
+date: 2026-12-06
+categories: ["PWN", "TUCTF 2026"]
+tags: ["Buffer overflow", "Format string"]
+partial_solve: false
+used_ai: false
+---
+
 # Salt Shed
 ## Manual Inspection
 We are provided the binary for this challenge, also contained here as salt_shed.  
