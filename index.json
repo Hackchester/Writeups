@@ -1,9 +1,24 @@
 {
-  "generated": "2026-09-29T17:33:19Z",
+  "generated": "2026-12-19T02:44:18Z",
   "ctfs": [
+    {
+      "slug": "TUCTF 2026",
+      "name": "TUCTF 2026",
+      "year": "2026"
+    },
     {
       "slug": "SunshineCTF 2026",
       "name": "SunshineCTF 2026",
+      "year": "2026"
+    },
+    {
+      "slug": "Hack-O-Lantern",
+      "name": "Hack-O-Lantern",
+      "year": "2026"
+    },
+    {
+      "slug": "FortID CTF 2026",
+      "name": "FortID CTF 2026",
       "year": "2026"
     },
     {
@@ -13,6 +28,191 @@
     }
   ],
   "writeups": [
+    {
+      "id": "2026/TUCTF 2026/SaltShed",
+      "path": "writeups/2026/TUCTF 2026/SaltShed.md",
+      "title": "Salt Shed",
+      "authors": [
+        "Calvin Hall"
+      ],
+      "date": "2026-12-06",
+      "year": "2026",
+      "ctf": "TUCTF 2026",
+      "category": "PWN",
+      "categories": [
+        "PWN",
+        "TUCTF 2026"
+      ],
+      "tags": [
+        "buffer overflow",
+        "format string"
+      ],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "We are provided the binary for this challenge, salt_shed."
+    },
+    {
+      "id": "2026/TUCTF 2026/PrintBait",
+      "path": "writeups/2026/TUCTF 2026/PrintBait.md",
+      "title": "Print Bait Ooh Ha Ha!",
+      "authors": [
+        "Brightshades"
+      ],
+      "date": "2026-12-05",
+      "year": "2026",
+      "ctf": "TUCTF 2026",
+      "category": "Misc",
+      "categories": [
+        "Misc",
+        "TUCTF 2026"
+      ],
+      "tags": [
+        "3d printing"
+      ],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "I do enjoy Misc challenges, and this is one of only two misc challenges for this CTF the other being a game where you can deplete your time to give it to your teammates, or just se…"
+    },
+    {
+      "id": "2026/Hack-O-Lantern/Wait_for_it",
+      "path": "writeups/2026/Hack-O-Lantern/Wait_for_it.md",
+      "title": "Wait For It",
+      "authors": [
+        "0xdvt"
+      ],
+      "date": "2026-11-01",
+      "year": "2026",
+      "ctf": "Hack-O-Lantern",
+      "category": "rev",
+      "categories": [
+        "rev",
+        "Hack-O-Lantern"
+      ],
+      "tags": [
+        "rev",
+        "gdb",
+        "cutter",
+        "hexeditor",
+        "golang"
+      ],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "Given: challenge file"
+    },
+    {
+      "id": "2026/FortID CTF 2026/meteor_shower",
+      "path": "writeups/2026/FortID CTF 2026/meteor_shower.md",
+      "title": "Meteor Shower",
+      "authors": [
+        "s0g3king"
+      ],
+      "date": "2026-10-10",
+      "year": "2026",
+      "ctf": "FortID CTF 2026",
+      "category": "Rev",
+      "categories": [
+        "Rev",
+        "FortID CTF 2026"
+      ],
+      "tags": [
+        "nes",
+        "6502",
+        "ghidra",
+        "bacon cipher"
+      ],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "We are given a NES ROM:"
+    },
+    {
+      "id": "2026/FortID CTF 2026/doctor_bye_bye",
+      "path": "writeups/2026/FortID CTF 2026/doctor_bye_bye.md",
+      "title": "Doctor Bye Bye",
+      "authors": [
+        "dax"
+      ],
+      "date": "2026-10-10",
+      "year": "2026",
+      "ctf": "FortID CTF 2026",
+      "category": "Web",
+      "categories": [
+        "Web",
+        "FortID CTF 2026"
+      ],
+      "tags": [
+        "sql injection"
+      ],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "We have a website which uses a MySQL database to store data about doctors."
+    },
+    {
+      "id": "2026/FortID CTF 2026/desbox",
+      "path": "writeups/2026/FortID CTF 2026/desbox.md",
+      "title": "DESBox",
+      "authors": [
+        "dax"
+      ],
+      "date": "2026-10-10",
+      "year": "2026",
+      "ctf": "FortID CTF 2026",
+      "category": "Crypto",
+      "categories": [
+        "Crypto",
+        "FortID CTF 2026"
+      ],
+      "tags": [
+        "des",
+        "3des"
+      ],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "When we connect to the challenge, we see something imitating the well-known DOS emulator, DOSBox. We also see a directory listing, including a FLAG.BIN. Unfortunately, this is just…"
+    },
+    {
+      "id": "2026/FortID CTF 2026/breaking_news",
+      "path": "writeups/2026/FortID CTF 2026/breaking_news.md",
+      "title": "Breaking News",
+      "authors": [
+        "0xdvt"
+      ],
+      "date": "2026-10-10",
+      "year": "2026",
+      "ctf": "FortID CTF 2026",
+      "category": "OSINT",
+      "categories": [
+        "OSINT",
+        "FortID CTF 2026"
+      ],
+      "tags": [
+        "osint",
+        "bluesky",
+        "git"
+      ],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "Like every other OSINT challenge, when we are given an image, we first look through the metadata using tools like exiftool. Unfortunately, this images metadata was filled with rand…"
+    },
+    {
+      "id": "2026/FortID CTF 2026/baby_misc",
+      "path": "writeups/2026/FortID CTF 2026/baby_misc.md",
+      "title": "Baby Misc",
+      "authors": [
+        "dax"
+      ],
+      "date": "2026-10-10",
+      "year": "2026",
+      "ctf": "FortID CTF 2026",
+      "category": "Intro",
+      "categories": [
+        "Intro",
+        "FortID CTF 2026"
+      ],
+      "tags": [],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "We're given a huge zip file which took more than 3mins to unzip on my system!! with hundreds of nested directories, each with a numerical name."
+    },
     {
       "id": "2026/SunshineCTF 2026/total_recall",
       "path": "writeups/2026/SunshineCTF 2026/total_recall.md",
