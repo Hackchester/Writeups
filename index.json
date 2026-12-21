@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:10:29Z",
+  "generated": "2026-12-21T15:37:03Z",
   "ctfs": [
     {
       "slug": "niteCTF 2026",
@@ -27,12 +27,43 @@
       "year": "2026"
     },
     {
+      "slug": "Backdoor CTF 2026",
+      "name": "Backdoor CTF 2026",
+      "year": "2026"
+    },
+    {
       "slug": "DEADFACE CTF 2025",
       "name": "DEADFACE CTF 2025",
       "year": "2025"
     }
   ],
   "writeups": [
+    {
+      "id": "2026/Backdoor CTF 2026/muscleman",
+      "path": "writeups/2026/Backdoor CTF 2026/muscleman.md",
+      "title": "muscleman",
+      "authors": [
+        "s0g3king"
+      ],
+      "date": "2026-12-19",
+      "year": "2026",
+      "ctf": "Backdoor CTF 2026",
+      "category": "Pwn",
+      "categories": [
+        "Pwn",
+        "Backdoor CTF 2026"
+      ],
+      "tags": [
+        "musl",
+        "fsop",
+        "stderr",
+        "file struct",
+        "exit handlers"
+      ],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "Given: chall, libc.so musl, and nc HOST PORT."
+    },
     {
       "id": "2026/niteCTF 2026/r37_5ervic3",
       "path": "writeups/2026/niteCTF 2026/r37_5ervic3.md",
@@ -58,7 +89,7 @@
       ],
       "partial_solve": false,
       "used_ai": false,
-      "excerpt": "Given: zephyr.elf, run.sh, a fake flag.txt, and"
+      "excerpt": "Given: zephyr.elf, run.sh, a flag.txt, and"
     },
     {
       "id": "2026/TUCTF 2026/SaltShed",
