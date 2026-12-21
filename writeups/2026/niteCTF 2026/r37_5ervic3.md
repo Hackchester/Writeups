@@ -10,7 +10,7 @@ used_ai: false
 
 ## Challenge
 
-Given: `zephyr.elf`, `run.sh`, a fake `flag.txt`, and
+Given: `zephyr.elf`, `run.sh`, a `flag.txt`, and
 `ncat --ssl asadasd.challsb.nitectf.com 1337`.
 
 ## Recon
