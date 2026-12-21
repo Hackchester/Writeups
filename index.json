@@ -1,6 +1,11 @@
 {
-  "generated": "2026-12-19T02:44:18Z",
+  "generated": "2026-12-21T15:10:29Z",
   "ctfs": [
+    {
+      "slug": "niteCTF 2026",
+      "name": "niteCTF 2026",
+      "year": "2026"
+    },
     {
       "slug": "TUCTF 2026",
       "name": "TUCTF 2026",
@@ -28,6 +33,33 @@
     }
   ],
   "writeups": [
+    {
+      "id": "2026/niteCTF 2026/r37_5ervic3",
+      "path": "writeups/2026/niteCTF 2026/r37_5ervic3.md",
+      "title": "r37_5ervic3",
+      "authors": [
+        "s0g3king"
+      ],
+      "date": "2026-12-12",
+      "year": "2026",
+      "ctf": "niteCTF 2026",
+      "category": "Pwn",
+      "categories": [
+        "Pwn",
+        "niteCTF 2026"
+      ],
+      "tags": [
+        "aarch64",
+        "arm rop",
+        "toctou",
+        "race condition",
+        "semihosting",
+        "zephyr"
+      ],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "Given: zephyr.elf, run.sh, a fake flag.txt, and"
+    },
     {
       "id": "2026/TUCTF 2026/SaltShed",
       "path": "writeups/2026/TUCTF 2026/SaltShed.md",
