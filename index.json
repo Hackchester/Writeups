@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:37:03Z",
+  "generated": "2026-12-26T10:55:37Z",
   "ctfs": [
     {
       "slug": "niteCTF 2026",
@@ -63,6 +63,29 @@
       "partial_solve": false,
       "used_ai": false,
       "excerpt": "Given: chall, libc.so musl, and nc HOST PORT."
+    },
+    {
+      "id": "2026/Backdoor CTF 2026/Couch_Potato",
+      "path": "writeups/2026/Backdoor CTF 2026/Couch_Potato.md",
+      "title": "Couch Potato",
+      "authors": [
+        "Brightshades"
+      ],
+      "date": "2026-12-19",
+      "year": "2026",
+      "ctf": "Backdoor CTF 2026",
+      "category": "Misc",
+      "categories": [
+        "Misc",
+        "BackdoorCTF 2026"
+      ],
+      "tags": [
+        "teletext",
+        "ir sensors"
+      ],
+      "partial_solve": false,
+      "used_ai": false,
+      "excerpt": "Misc is as varied as always. Aside from \"TV\", some key words seem to be \"IR Receivers\" and \"Teletext\". We're also given three files: teletext.t42, remote_codes.txt and living_room.…"
     },
     {
       "id": "2026/niteCTF 2026/r37_5ervic3",
